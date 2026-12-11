@@ -1,0 +1,101 @@
+origin	https://github.com/ElodieFl/protocol-library.git (fetch)
+origin	https://github.com/ElodieFl/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+Switched to a new branch 'docs/add-Elodie_Flo'
+On branch docs/add-Elodie_Flo
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contributors/Elodie_Flo.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+On branch docs/add-Elodie_Flo
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contributors/Elodie_Flo.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+remote: 
+remote: Create a pull request for 'docs/add-Elodie_Flo' on GitHub by visiting:        
+remote:      https://github.com/ElodieFl/protocol-library/pull/new/docs/add-Elodie_Flo        
+remote: 
+To https://github.com/ElodieFl/protocol-library.git
+ * [new branch]      docs/add-Elodie_Flo -> docs/add-Elodie_Flo
+On branch feat/qpcr-protocol
+Your branch is up to date with 'origin/feat/qpcr-protocol'.
+
+nothing to commit, working tree clean
+* db16f4a feat: add qPCR protocol
+*   0ae5438 Merge pull request #34 from lilassoued19-cyber/docs/add-lilassoued19-cyber
+|\  
+| * 4211dd7 docs: add lilassoued19-cyber to contributors
+* |   10c56bb Merge pull request #39 from Kamgnwo-A/docs/add-Kamgnwo-A
+|\ \  
+| * | ec5a8fa docs: add Kamgnwo-A to contributors
+* | |   1a9b14c Merge pull request #32 from auroresch09/docs/add-auroresch09
+|\ \ \  
+| * | | f7aec28 docs: add auroresch09 to contributors
+| | |/  
+| |/|   
+* | |   07eed6c Merge pull request #33 from HasAbdoul/docs/add-HasAbdoul
+|\ \ \  
+| * | | 1948683 docs: add HasAbdoul to contributors
+| |/ /  
+* | |   0321a1a Merge pull request #35 from etsekomlanfernand-stack/docs/add-etsekomlanfernand-stack
+|\ \ \  
+| * | | 093829d docs: add etsekomlanfernand-stack to contributors
+| |/ /  
+* | |   82e5222 Merge pull request #40 from Dylan430122/docs/add-Dylan430122
+|\ \ \  
+| * | | bde40bb docs: set group number to 2 for Dylan430122
+| * | | 56afb01 docs: correct group number for Dylan430122
+| * | | c6983f7 docs: add Dylan430122 to contributors
+* | | |   45a2b0f Merge pull request #43 from theobatardiere/docs/add-theobatardiere
+|\ \ \ \  
+| * | | | a27e3fa docs: add theobatardiere to contributors
+| | |_|/  
+| |/| |   
+* | | |   16390d3 Merge pull request #47 from AnnxSooxx/docs/add-AnnxSooxx
+|\ \ \ \  
+| * | | | 940e89e docs: add AnnxSooxx to contributors
+| |/ / /  
+* | | |   d127b54 Merge pull request #31 from korantinlp-byte/docs/add-korantinlp-byte
+|\ \ \ \  
+| * | | | cecf04d Delete contributors/add-korantinlp-byte.md
+| * | | |   e928145 merge: keep korantinlp-byte contributor file
+| |\ \ \ \  
+| | * | | | f3ecc2f Delete contributors/korantinlp-byte.md
+| * | | | | 186b56a docs: add korantinlp-byte to contributors
+| |/ / / /  
+| * | | | 51c076c docs: add korantinlp-byte to contributors
+| * | | | 4d3510b docs: add korantinlp-byte to contributors
+| * | | | 8f08499 docs: add korantinlp-byte to contributors
+| | |_|/  
+| |/| |   
+* | | |   4656194 Merge pull request #27 from adrnga7/docs/adrnga7
+|\ \ \ \  
+| |_|/ /  
+|/| | |   
+| * | | 8bbac2d docs: add adrnga7 to contributors
+| |/ /  
+* | |   8dfa67c Merge pull request #29 from damienp95/docs/add-damienp95
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 54dba14 docs: add damienp95 to contributors
+| |/  
+* |   a8da6ac Merge pull request #26 from VictorLitaize/docs/add-VictorLitaize
+|\ \  
+| |/  
+|/|   
+| * ab2a18d docs: fix title in contributor file
+| * eac4541 docs: add VictorLitaize to contributors
+|/  
+| * 064cf84 docs: add ElodieFl to contributors
+| * 58a4832 Update contributor information for Elodie Fl
+| * c0f5cea Rename Elodie_Flo.md to Elodie_Fl.md
+| * d224c7f docs: add ElodieFl to contributors
+|/  
+* 74e1ec2 docs: clarify issue #1 linking and how to resolve PR conflicts
+* d8c3ad5 Add org and author details
+* e036880 Initial commit

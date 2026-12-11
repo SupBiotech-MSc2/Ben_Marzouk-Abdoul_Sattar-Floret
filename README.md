@@ -35,3 +35,7 @@ one.
    copy of this repo.
 2. Every group member clones the new repo locally.
 3. Follow `instuctions.md` from Section 0 onward.
+
+## Branching strategy
+
+We choose a trunk-based development workflow. Each contributor works on short-lived branches and merges changes into the main branch frequently. This approach reduces merge conflicts and keeps the main branch up to date.
