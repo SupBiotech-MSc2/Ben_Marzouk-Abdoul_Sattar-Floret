@@ -99,3 +99,1034 @@ nothing to commit, working tree clean
 * 74e1ec2 docs: clarify issue #1 linking and how to resolve PR conflicts
 * d8c3ad5 Add org and author details
 * e036880 Initial commit
+  972  git push origin main
+  973  cd Git-Course/Ben_Marzouk-Abdoul_Sattar-Floret/
+  974  ls
+  975  rm Ben_Marzouk-Abdoul_Sattar-Floret/
+  976  rmdir Ben_Marzouk-Abdoul_Sattar-Floret/
+  977  rmdir -r Ben_Marzouk-Abdoul_Sattar-Floret/
+  978  ls
+  979  rm -r Ben_Marzouk-Abdoul_Sattar-Floret
+  980  ls
+  981  git clone https://github.com/SupBiotech-MSc2/Ben_Marzouk-Abdoul_Sattar-Floret.git
+  982  cd Ben_Marzouk-Abdoul_Sattar-Floret/
+  983  ls
+  984  nano protocol.md
+  985  git status
+  986  git add protocol.md
+  987  git status
+  988  git commit -m "feat: add team note from Elodie"
+  989  git push origin main
+  990  cd ..
+  991  rm -r Ben_Marzouk-Abdoul_Sattar-Floret
+  992  ls
+  993  git clone https://github.com/SupBiotech-MSc2/Ben_Marzouk-Abdoul_Sattar-Floret.git
+  994  cd Ben_Marzouk-Abdoul_Sattar-Floret/
+  995  ls
+  996  nano protocol.md
+  997  git status
+  998  git commit -m "feat: add team note from Elodie"
+  999  git add protocol.md
+ 1000  git status
+ 1001  git push
+ 1002  git push origin main
+ 1003  git commit -m "feat: add team note from Elodie"
+ 1004  nano protocol.md
+ 1005  cd ..
+ 1006  rm -r Ben_Marzouk-Abdoul_Sattar-Floret
+ 1007  git clone https://github.com/SupBiotech-MSc2/Ben_Marzouk-Abdoul_Sattar-Floret.git
+ 1008  cd Ben_Marzouk-Abdoul_Sattar-Floret/
+ 1009  ls
+ 1010  vim protocol.md
+ 1011  cd Git-Course/Ben_Marzouk-Abdoul_Sattar-Floret/Ben_Marzouk-Abdoul_Sattar-Floret/
+ 1012  nano protocol.md
+ 1013  Git-Course/Ben_Marzouk-Abdoul_Sattar-Floret/Ben_Marzouk-Abdoul_Sattar-Floret/
+ 1014  cd Git-Course/Ben_Marzouk-Abdoul_Sattar-Floret/Ben_Marzouk-Abdoul_Sattar-Floret/
+ 1015  ls
+ 1016  nano protocol.md
+ 1017  git status
+ 1018  git add protocol.md
+ 1019  git status
+ 1020  git push origin main
+ 1021  git remote -v
+ 1022  git status
+ 1023  cd ..
+ 1024  cd ~/Git-Course
+ 1025  rm -rf Ben_Marzouk-Abdoul_Sattar-Floret
+ 1026  ls
+ 1027  git clone https://github.com/SupBiotech-MSc2/Ben_Marzouk-Abdoul_Sattar-Floret.git
+ 1028  cd Ben_Marzouk-Abdoul_Sattar-Floret
+ 1029  git status
+ 1030  pwd
+ 1031  git status
+ 1032  git branch
+ 1033  git config --global --list
+ 1034  it config --global user.name "ElodieFl"
+ 1035  git config --global user.name "ElodieFl"
+ 1036  git config --global --list
+ 1037  ls
+ 1038  git branch
+ 1039  git remote -v
+ 1040  touch worklog-Elodie.txt
+ 1041  echo "Début du TP Git - Driver 1" >> worklog-Elodie.txt
+ 1042  cat worklog-Elodie.txt
+ 1043  nano protocol.md
+ 1044  git status
+ 1045  git diff
+ 1046  git add protocol.md
+ 1047  git status
+ 1048  git commit -m "feat: add team note from Elodie"
+ 1049  git log --oneline -5
+ 1050  git push origin main
+ 1051  git log --oneline
+ 1052  git push origin main
+ 1053  sudo apt update
+ 1054  sudo apt install gh
+ 1055  gh auth login
+ 1056  conda activate tp_crk3 
+ 1057  ls
+ 1058  cd home
+ 1059  cd TP1_CRK3/
+ 1060  LS
+ 1061  ls
+ 1062  cd models/
+ 1063  ls
+ 1064  cd ..
+ 1065  cd scripts/
+ 1066  ls
+ 1067  cd ..
+ 1068  cd data
+ 1069  ls
+ 1070  conda deactivate
+ 1071  conda --version
+ 1072  conda update conda
+ 1073  conda env create   --name rachis-qiime2-2026.10   --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.10/qiime2/released/rachis-qiime2-linux-64-conda.yml
+ 1074  conda activate rachis-qiime2-2026.10
+ 1075  conda env create   --name rachis-qiime2-2026.10   --file https://raw.githubusercontent.com/qiime2/distributions/refs/heads/dev/2026.10/qiime2/released/rachis-qiime2-linux-64-conda.yml
+ 1076  conda activate rachis-qiime2-2026.10
+ 1077  qiime info
+ 1078  mkdir gut-to-soil
+ 1079  cd gut-to-soil
+ 1080  wget -O sample-metadata.tsv 'https://gut-to-soil-tutorial.readthedocs.io/en/2026.10/data/gut-to-soil/sample-metadata.tsv'
+ 1081  wget -O demux.qza 'https://gut-to-soil-tutorial.readthedocs.io/en/2026.10/data/gut-to-soil/demux.qza'
+ 1082  ls
+ 1083  qiime metadata tabulate   --m-input-file sample-metadata.tsv   --o-visualization sample-metadata.qzv
+ 1084  qiime demux summarize   --i-data demux.qza   --o-visualization demux.qzv
+ 1085  conda activate tp_crk3
+ 1086  pymol
+ 1087  find ~ -name "crk3_alphafold.pdb"
+ 1088  ls
+ 1089  cd TP1_CRK3/
+ 1090  ls
+ 1091  cd scripts/
+ 1092  ls
+ 1093  nano build_crk3.py 
+ 1094  python scripts/build_crk3.py
+ 1095  cd ..
+ 1096  python scripts/build_crk3.py
+ 1097  cd scripts/
+ 1098  ls
+ 1099  cd ..
+ 1100  cd models/
+ 1101  ls
+ 1102  cd ..
+ 1103  pymol
+ 1104  ls
+ 1105  cmd.get_names() echo $DISPLAY
+ 1106  echo $WAYLAND_DISPLAY
+ 1107  echo $DISPLAY
+ 1108  echo $WAYLAND_DISPLAY
+ 1109  glxinfo -B
+ 1110  conda deactivate
+ 1111  glxinfo -B
+ 1112  ls -l /dev/dxg
+ 1113  sudo apt update
+ 1114  sudo apt install --reinstall libgl1-mesa-dri mesa-utils mesa-vulkan-drivers
+ 1115  glxinfo -B
+ 1116  ls /usr/lib/wsl/lib
+ 1117  ls /usr/lib/x86_64-linux-gnu/dri/ | grep d3d12
+ 1118  conda activate tp_crk3
+ 1119  pymol
+ 1120  cd TP1_CRK3/
+ 1121  pymol
+ 1122  ls -lh /mnt/c/Users/HP/Desktop/test_pymol.png
+ 1123  pkill pymol
+ 1124  LIBGL_ALWAYS_SOFTWARE=1 pymol
+ 1125  conda activate tp_crk3
+ 1126  which pymol
+ 1127  pymol -V
+ 1128  conda list pymol
+ 1129  pymol -cq -d "fetch 1fvv, async=0; show cartoon; orient; zoom; ray 1200,900; png /mnt/c/Users/HP/Desktop/test_pymol.png; quit"
+ 1130  ls -lh /mnt/c/Users/HP/Desktop/test_pymol.png
+ 1131  export GALLIUM_DRIVER=d3d12
+ 1132  glxinfo -B
+ 1133  pymol
+ 1134  glxinfo -B
+ 1135  pkill pymol
+ 1136  conda list | grep -E "pymol|qt|pyqt|libgl|mesa|glew"
+ 1137  find "$CONDA_PREFIX" -type f -name "libqxcb.so"
+ 1138  find "$CONDA_PREFIX" -type f -name "libqeglfs.so"
+ 1139  find "$CONDA_PREFIX" -type f \( -name "libqxcb-glx-integration.so" -o -name "libqxcb-egl-integration.so" \)
+ 1140  echo $QT_PLUGIN_PATH
+ 1141  echo $QT_QPA_PLATFORM_PLUGIN_PATH
+ 1142  find "$CONDA_PREFIX/plugins" -maxdepth 2 -type f | grep -E "xcb|glx|egl"
+ 1143  export GALLIUM_DRIVER=d3d12
+ 1144  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1145  pymol
+ 1146  pkill pymol
+ 1147  unset GALLIUM_DRIVER
+ 1148  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1149  export QT_OPENGL=software
+ 1150  pymol
+ 1151  conda desactivate
+ 1152  conda deactivate
+ 1153  cd ..
+ 1154  conda deactivate
+ 1155  wget -L -O mgltools.tar.gz "https://github.com/sannerlab/downloads/releases/download/mgltools-1.5.7/mgltools_x86_64Linux2_1.5.7p1.tar.gz"
+ 1156  tar -xzvf mgltools.tar.gz
+ 1157  cd mgltools_x86_64Linux2_1.5.7
+ 1158  ./install.sh
+ 1159  ./bin/adt
+ 1160  ./bin/adt 2>&1 | tee ~/adt_debug.txt
+ 1161  conda deactivate
+ 1162  tail -40 ~/adt_debug.txt
+ 1163  sudo apt update
+ 1164  sudo apt install libglu1-mesa
+ 1165  cd ~/mgltools_x86_64Linux2_1.5.7
+ 1166  ./bin/adt
+ 1167  cd ~/TP1_CRK3
+ 1168  cat clash_analysis/CDK2_06_clashes.txt
+ 1169  ls -lh prepared/
+ 1170  head -n 15 prepared/crk3_receptor.pdbqt
+ 1171  head -n 15 docking/CDK2_06_out.pdbqt
+ 1172  head -n 15 prepared/crk3_H.pdb
+ 1173  cd ~/TP1_CRK3
+ 1174  echo "=== crk3_H ==="
+ 1175  grep " CA  TYR A  23 " prepared/crk3_H.pdb
+ 1176  echo "=== crk3_aligned ==="
+ 1177  grep " CA  TYR A  23 " prepared/crk3_aligned.pdb
+ 1178  echo "=== crk3_best ==="
+ 1179  grep " CA  TYR A  23 " models/crk3_best.pdb
+ 1180  echo "=== crk3_receptor ==="
+ 1181  grep " CA  TYR A  23 " prepared/crk3_receptor.pdbqt
+ 1182  cd ~/TP1_CRK3
+ 1183  cat > analyze_contacts.py <<'PY'
+ 1184  import glob
+ 1185  import os
+ 1186  import math
+ 1187  RECEPTOR = "prepared/crk3_receptor.pdbqt"
+ 1188  # Rayons de Van der Waals approximatifs (Å)
+ 1189  RADII = {"C": 1.70, "N": 1.55, "O": 1.52, "S": 1.80, "P": 1.80}
+ 1190  def read_atoms(filename):
+ 1191      atoms = []
+ 1192      with open(filename) as f:
+ 1193          for line in f:
+ 1194              if not line.startswith(("ATOM", "HETATM")):
+ 1195                  continue
+ 1196              atom_type = line.split()[-1].upper()
+ 1197              # Ignorer les hydrogènes
+ 1198              if atom_type.startswith("H"):
+ 1199                  continue
+ 1200              element = atom_type[0]
+ 1201              if element not in RADII:
+ 1202                  continue
+ 1203              try:
+ 1204                  x = float(line[30:38])
+ 1205                  y = float(line[38:46])
+ 1206                  z = float(line[46:54])
+ 1207              except ValueError:
+ 1208                  continue
+ 1209              atoms.append({
+ 1210                  "name": line[12:16].strip(),
+ 1211                  "residue": line[17:26].strip(),
+ 1212                  "element": element,
+ 1213                  "xyz": (x, y, z)
+ 1214              })
+ 1215      return atoms
+ 1216  protein = read_atoms(RECEPTOR)
+ 1217  print("Nombre d'atomes lourds du récepteur :", len(protein))
+ 1218  for ligand_file in sorted(glob.glob("docking/CDK2_*_out.pdbqt")):
+ 1219      ligand = read_atoms(ligand_file)
+ 1220      contacts = {}
+ 1221      clashes = []
+ 1222      for p in protein:
+ 1223          for l in ligand:
+ 1224              d = math.dist(p["xyz"], l["xyz"])
+ 1225              # Résidus à moins de 4 Å
+ 1226              if d <= 4.0:
+ 1227                  residue = p["residue"]
+ 1228                  contacts[residue] = min(
+ 1229                      contacts.get(residue, float("inf")), d
+ 1230                  )
+ 1231              # Chevauchement stérique significatif
+ 1232              limit = RADII[p["element"]] + RADII[l["element"]] - 0.4
+ 1233              if d < limit:
+ 1234                  clashes.append((p, l, d))
+ 1235      name = os.path.basename(ligand_file).replace("_out.pdbqt", "")
+ 1236      print("\n" + "=" * 55)
+ 1237      print(name)
+ 1238      print("Résidus en contact (< 4 Å) :", len(contacts))
+ 1239      for residue, distance in sorted(contacts.items()):
+ 1240          print(f"  {residue} (distance minimale : {distance:.2f} Å)")
+ 1241      print("Paires avec chevauchement stérique :", len(clashes))
+ 1242      for p, l, d in sorted(clashes, key=lambda x: x[2])[:5]:
+ 1243          print(
+ 1244              f"  {p['residue']} ({p['name']}) - "
+ 1245              f"ligand {l['name']} : {d:.2f} Å"
+ 1246          )
+ 1247  PY
+ 1248  python analyze_contacts.py
+ 1249  atom_type = line.split()[-1].upper()
+ 1250  # Correspondance des types d'atomes AutoDock
+ 1251  type_to_element = {
+ 1252  }
+ 1253  if atom_type not in type_to_element:;     continue;  element = type_to_element[atom_type]
+ 1254  nano analyze_contacts.py
+ 1255  python analyze_contacts.py > contacts_results.txt
+ 1256  nano analyze_contacts.py
+ 1257  python analyze_contacts.py > contacts_results.txt
+ 1258  cat contacts_results.txt
+ 1259  find docking prepared -type f | sort | grep -E 'CDK2_09|pdbqt|sdf|pdb'
+ 1260  ls -lh figures/
+ 1261  explorer.exe figures
+ 1262  cd ~/TP1_CRK3
+ 1263  head -n 15 models/crk3_alphafold.pdb
+ 1264  cd ~/TP1_CRK3
+ 1265  grep '^ATOM' models/crk3_alphafold.pdb | head -n 10
+ 1266  cd ~/TP1_CRK3
+ 1267  python - <<'PY'
+ 1268  from statistics import mean
+ 1269  file = "models/crk3_alphafold.pdb"
+ 1270  scores = {}
+ 1271  with open(file) as f:
+ 1272      for line in f:
+ 1273          if line.startswith("ATOM") and line[12:16].strip() == "CA":
+ 1274              residue = int(line[22:26])
+ 1275              bfactor = float(line[60:66])
+ 1276              scores[residue] = bfactor
+ 1277  all_scores = list(scores.values())
+ 1278  print("Number of residues:", len(all_scores))
+ 1279  print("Mean pLDDT:", round(mean(all_scores), 2))
+ 1280  print("Minimum pLDDT:", round(min(all_scores), 2))
+ 1281  print("Maximum pLDDT:", round(max(all_scores), 2))
+ 1282  print("\nAlphaFold residue scores:")
+ 1283  for i in [23, 29, 30, 31, 37, 100, 103, 104, 163, 306]:
+ 1284      if i in scores:
+ 1285          print(f"Residue {i}: {scores[i]:.2f}")
+ 1286  PY
+ 1287  cat CRK3.ini
+ 1288  cat prepared/box.pdb
+ 1289  cat prepared/box.txt
+ 1290  pymol -cq scripts/figure_pocket.py
+ 1291  grep -m1 "REMARK VINA RESULT" docking/CDK2_*_out.pdbqt
+ 1292  conda activate tp_crk3
+ 1293  cd ~/TP1_CRK3
+ 1294  mk_export.py docking/CDK2_09_out.pdbqt -s docking/CDK2_09_docked.sdf
+ 1295  grep -m1 "REMARK VINA RESULT" docking/CDK2_09_out.pdbqt
+ 1296  from pymol import cmd, util
+ 1297  ligand_name = "CDK2_09"
+ 1298  cmd.reinitialize() cmd.load("prepared/crk3_aligned.pdb", "crk3")
+ 1299  cmd.load("prepared/ligand107_aligned.pdb", "ref107")
+ 1300  cmd.load(f"docking/{ligand_name}_docked.sdf", "poses")
+ 1301  cmd.create("pose1", "poses", 1, 1)   # meilleure pose
+ 1302  cmd.delete("poses")
+ 1303  # Affichage
+ 1304  cmd.hide("everything")
+ 1305  cmd.bg_color("white")
+ 1306  cmd.show("cartoon", "crk3")
+ 1307  cmd.color("cyan", "crk3")
+ 1308  cmd.set("cartoon_transparency", 0.6)
+ 1309  # Ligand 107 de référence (gris) et pose docké (jaune)
+ 1310  cmd.show("sticks", "ref107")
+ 1311  cmd.color("gray60", "ref107")
+ 1312  cmd.show("sticks", "pose1")
+ 1313  cmd.color("yellow", "pose1")
+ 1314  cmd.set("stick_radius", 0.15, "ref107")
+ 1315  cmd.set("stick_radius", 0.25, "pose1")
+ 1316  # Poche autour de la pose
+ 1317  cmd.select("pocket", "byres (crk3 within 4.0 of pose1)")
+ 1318  cmd.show("sticks", "pocket")
+ 1319  cmd.color("green", "pocket")
+ 1320  util.cnc("all")
+ 1321  # Liaisons hydrogène
+ 1322  cmd.distance("hbonds", "pose1", "pocket", 3.5, mode=2)
+ 1323  cmd.color("red", "hbonds")
+ 1324  cmd.hide("labels", "hbonds")
+ 1325  cmd.set("dash_gap", 0.3)
+ 1326  cmd.set("dash_width", 3)
+ 1327  # Étiquettes des résidus
+ 1328  cmd.set("label_size", 16)
+ 1329  cmd.set("label_color", "black")
+ 1330  cmd.set("label_position", (0, 0, 3))
+ 1331  cmd.label("pocket and name CA", '"%s%s" % (resn, resi)')
+ 1332  # Liste des résidus de la poche
+ 1333  space = {"res": []}
+ 1334  cmd.iterate("pocket and name CA", "res.append(resn + resi)", space=space)
+ 1335  print("Résidus < 4 Å de", ligand_name, ":", ", ".join(space["res"]))
+ 1336  # Export
+ 1337  cmd.orient("pose1")
+ 1338  cmd.zoom("pose1", 8)
+ 1339  cmd.set("ray_shadows", 0)
+ 1340  cmd.set("antialias", 2)
+ 1341  cmd.ray(2000, 1500)
+ 1342  cmd.png(f"figures/pose_{ligand_name}.png", dpi=300)
+ 1343  print(f"Figure enregistrée : figures/pose_{ligand_name}.png")
+ 1344  mkdir -p scripts figures
+ 1345  cat > scripts/figure_pose.py << 'EOF'
+ 1346  from pymol import cmd, util
+ 1347  ligand_name = "CDK2_09"
+ 1348  cmd.reinitialize()
+ 1349  cmd.load("prepared/crk3_aligned.pdb", "crk3")
+ 1350  cmd.load("prepared/ligand107_aligned.pdb", "ref107")
+ 1351  cmd.load(f"docking/{ligand_name}_docked.sdf", "poses")
+ 1352  cmd.create("pose1", "poses", 1, 1)
+ 1353  cmd.delete("poses")
+ 1354  cmd.hide("everything")
+ 1355  cmd.bg_color("white")
+ 1356  cmd.show("cartoon", "crk3")
+ 1357  cmd.color("cyan", "crk3")
+ 1358  cmd.set("cartoon_transparency", 0.6)
+ 1359  cmd.show("sticks", "ref107")
+ 1360  cmd.color("gray60", "ref107")
+ 1361  cmd.show("sticks", "pose1")
+ 1362  cmd.color("yellow", "pose1")
+ 1363  cmd.set("stick_radius", 0.15, "ref107")
+ 1364  cmd.set("stick_radius", 0.25, "pose1")
+ 1365  cmd.select("pocket", "byres (crk3 within 4.0 of pose1)")
+ 1366  cmd.show("sticks", "pocket")
+ 1367  cmd.color("green", "pocket")
+ 1368  util.cnc("all")
+ 1369  cmd.distance("hbonds", "pose1", "pocket", 3.5, mode=2)
+ 1370  cmd.color("red", "hbonds")
+ 1371  cmd.hide("labels", "hbonds")
+ 1372  cmd.set("dash_gap", 0.3)
+ 1373  cmd.set("dash_width", 3)
+ 1374  cmd.set("label_size", 16)
+ 1375  cmd.set("label_color", "black")
+ 1376  cmd.label("pocket and name CA", '"%s%s" % (resn, resi)')
+ 1377  space = {"res": []}
+ 1378  cmd.iterate("pocket and name CA", "res.append(resn + resi)", space=space)
+ 1379  print("Residues < 4 A of", ligand_name, ":", ", ".join(space["res"]))
+ 1380  cmd.orient("pose1")
+ 1381  cmd.zoom("pose1", 8)
+ 1382  cmd.set("ray_shadows", 0)
+ 1383  cmd.set("antialias", 2)
+ 1384  cmd.ray(2000, 1500)
+ 1385  cmd.png(f"figures/pose_{ligand_name}.png", dpi=300)
+ 1386  print(f"Figure saved: figures/pose_{ligand_name}.png")
+ 1387  EOF
+ 1388  pymol -cq scripts/figure_pose.py
+ 1389  conda activate tp_crk3
+ 1390  cd TP1_CRK3/
+ 1391  pdbfixer models/crk3_best.pdb --ph=7.4 --keep-heterogens=none --output=prepared/crk3_H.pdb
+ 1392  nano scripts/prepare_ligands.py
+ 1393  python scripts/prepare_ligands.py
+ 1394  ls prepared/*_H.sdf
+ 1395  which mk_prepare_ligand.py
+ 1396  for ligand in prepared/CDK2_*_H.sdf; do     name=$(basename "$ligand" _H.sdf);      mk_prepare_ligand.py         -i "$ligand"         -o "prepared/${name}.pdbqt"; done
+ 1397  ls prepared/*.pdbqt
+ 1398  ls
+ 1399  grep -i "DOPE" *.log
+ 1400  cd models/
+ 1401  grep -i "DOPE" *.log
+ 1402  ls
+ 1403  cd ..
+ 1404  grep -ri "DOPE" .
+ 1405  cat models/dope_scores.csv
+ 1406  pymol
+ 1407  LIBGL_ALWAYS_SOFTWARE=1 pymol
+ 1408  conda activate tp_crk3
+ 1409  unset GALLIUM_DRIVER
+ 1410  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1411  export QT_OPENGL=software
+ 1412  pymol
+ 1413  ls -lh ~/TP1_CRK3/models/structural_superposition.png
+ 1414  explorer.exe "$(wslpath -w ~/TP1_CRK3/models/structural_superposition.png)"
+ 1415  conda activate tp_crk3
+ 1416  unset GALLIUM_DRIVER
+ 1417  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1418  export QT_OPENGL=software
+ 1419  pymol
+ 1420  conda activate tp_crk3
+ 1421  unset GALLIUM_DRIVER
+ 1422  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1423  export QT_OPENGL=software
+ 1424  pymol
+ 1425  conda activate tp_crk3k3
+ 1426  unset GALLIUM_DRIVER
+ 1427  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1428  export QT_OPENGL=software
+ 1429  pymol
+ 1430  conda activate tp_crk3
+ 1431  unset GALLIUM_DRIVER
+ 1432  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1433  export QT_OPENGL=software
+ 1434  pymol
+ 1435  which pdbfixer
+ 1436  mkdir -p prepared
+ 1437  pdbfixer models/crk3_best.pdb --ph=7.4 --keep-heterogens=none --output=prepared/crk3_H.pdb
+ 1438  ls -lh prepared/crk3_H.pdb
+ 1439  ls prepared/CDK2_*.pdbqt
+ 1440  ls prepared/CDK2_*.pdbqt | wc -l
+ 1441  ls -lh prepared/CDK2_*.pdbqt
+ 1442  head -n 20 prepared/CDK2_01.pdbqt
+ 1443  tail -n 5 prepared/CDK2_01.pdbqt
+ 1444  grep -E '^(  .* V2000|M  CHG|M  ISO|M  STY|M  END)' data/CDK2_05.sdf
+ 1445  conda activate tp_crk3
+ 1446  unset GALLIUM_DRIVER
+ 1447  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1448  export QT_OPENGL=software
+ 1449  pymol
+ 1450  ls docking/
+ 1451  grep -i "affinity" docking/*.log
+ 1452  ls -lh docking/
+ 1453  find . -type f \( -name "*.pdbqt" -o -name "*.sdf" -o -name "*.log" -o -name "*.txt" \)
+ 1454  ls docking/CDK2_01_out.pdbqt
+ 1455  ls -l scripts/dock_all.sh
+ 1456  cd scripts/
+ 1457  ls
+ 1458  cd ..
+ 1459  conda activate tp_crk3
+ 1460  mkdir -p docking
+ 1461  vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_01.pdbqt --config prepared/box.txt --exhaustiveness 8 --num_modes 9 --seed 2026 --out docking/CDK2_01_out.pdbqt > docking/CDK2_01.log
+ 1462  mk_prepare_receptor.py -i prepared/crk3_aligned.pdb --write_pdbqt prepared/crk3_receptor.pdbqt --box_enveloping prepared/ligand107_aligned.pdb --padding 6.0 --write_vina_box prepared/box.txt
+ 1463  conda activate tp_crk3
+ 1464  mkdir -p docking
+ 1465  vina --receptor prepared/crk3_receptor.pdbqt --ligand prepared/CDK2_01.pdbqt --config prepared/box.txt --exhaustiveness 8 --num_modes 9 --seed 2026 --out docking/CDK2_01_out.pdbqt > docking/CDK2_01.log
+ 1466  ls -lh docking/
+ 1467  nano scripts/dock_all.sh
+ 1468  bash scripts/dock_all.sh
+ 1469  mk_export.py docking/CDK2_01_out.pdbqt -s docking/CDK2_01_docked.sdf
+ 1470  for ligand in docking/*_out.pdbqt; do     name=$(basename "$ligand" _out.pdbqt);      mk_export.py "$ligand"     -s "docking/${name}_docked.sdf"; done
+ 1471  ls docking/*_docked.sdf | wc -l
+ 1472  conda activate tp_crk3
+ 1473  unset GALLIUM_DRIVER
+ 1474  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1475  export QT_OPENGL=software
+ 1476  pymol
+ 1477  for i in $(seq -w 1 10); do     echo "===== CDK2_$i =====";     grep -E '^[[:space:]]*[0-9]+[[:space:]]+-?[0-9]' "docking/CDK2_$i.log"; done
+ 1478  ls docking/
+ 1479  for ligand in docking/*_out.pdbqt; do     name=$(basename "$ligand" _out.pdbqt);     mk_export.py "$ligand" -s "docking/${name}_docked.sdf"; done
+ 1480  conda activate tp_crk3
+ 1481  unset GALLIUM_DRIVER
+ 1482  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1483  export QT_OPENGL=software
+ 1484  pymol
+ 1485  conda activate tp_crk3
+ 1486  unset GALLIUM_DRIVER
+ 1487  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1488  export QT_OPENGL=software
+ 1489  pymol
+ 1490  conda activate tp_crk3
+ 1491  unset GALLIUM_DRIVER
+ 1492  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1493  export QT_OPENGL=software
+ 1494  pymol
+ 1495  find . -type f -iname "*.pir"
+ 1496  find . -type f | grep -Ei "align|CRK3|pir"
+ 1497  cat models/crk3_core.ali
+ 1498  cat models/crk3_template.ali
+ 1499  cat scripts/build_crk3.py
+ 1500  cat models/dope_scores.csv
+ 1501  explorer.exe .
+ 1502  mkdir -p figures
+ 1503  conda activate tp_crk3
+ 1504  unset GALLIUM_DRIVER
+ 1505  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1506  export QT_OPENGL=software
+ 1507  pymol
+ 1508  conda activate tp_crk3
+ 1509  unset GALLIUM_DRIVER
+ 1510  export QT_XCB_GL_INTEGRATION=xcb_glx
+ 1511  export QT_OPENGL=software
+ 1512  pymol
+ 1513  cd ~/protocol-library
+ 1514  ls
+ 1515  cd ..
+ 1516  ls
+ 1517  cd ~/protocol-library
+ 1518  cd Public/
+ 1519  ls
+ 1520  cd ~/protocol-library
+ 1521  cd ..
+ 1522  LS
+ 1523  ls
+ 1524  cd ..
+ 1525  cd ~/protocol-library
+ 1526  ls
+ 1527  cd home
+ 1528  cd elodie/
+ 1529  ls
+ 1530  cd ~/protocol-library
+ 1531  ls
+ 1532  cd Git-Course/
+ 1533  ls
+ 1534  cd protocol-library/
+ 1535  git remote -v
+ 1536  git branch
+ 1537  git remote -v
+ 1538  git status
+ 1539  cat contributors/Elodie_Flo.md
+ 1540  code contributors/Elodie_Flo.md
+ 1541  ls
+ 1542  cd ..
+ 1543  ls
+ 1544  cd ..
+ 1545  cd home/elodie/Git-Course/protocol-library/
+ 1546  git diff
+ 1547  code contributors/Elodie_Flo.md
+ 1548  git diff
+ 1549  git add -N contributors/Elodie_Flo.md
+ 1550  git diff
+ 1551  git add contributors/Elodie_Flo.md 
+ 1552  git diff --staged
+ 1553  git commit -m "docs: add ElodieFl contributor profile"
+ 1554  git log --oneline -1
+ 1555  git push origin docs/add-Elodie_Flo
+ 1556  git status
+ 1557  git branch
+ 1558  git log --oneline -3
+ 1559  git remote -v
+ 1560  git commit --amend -m "docs: add ElodieFl to contributors"
+ 1561  git push --force-with-lease origin docs/add-Elodie_Flo
+ 1562  git log --oneline -1
+ 1563  git status
+ 1564  ls contributors/
+ 1565  mv contributors/Elodie_Fl.md contributors/ElodieFl.md
+ 1566  mv contributors/Elodie_Flo.md contributors/ElodieFl.md
+ 1567  ls contributors/
+ 1568  git status
+ 1569  git add contributors/Elodie_Flo.md contributors/ElodieFl.md
+ 1570  git status
+ 1571  cat contributors/ElodieFl.md
+ 1572  git diff
+ 1573  cat contributors/ElodieFl.md
+ 1574  git status
+ 1575  cat contributors/ElodieFl.md
+ 1576  cd ..
+ 1577  cd home/elodie/Git-Course/protocol-library/
+ 1578  cat contributors/ElodieFl.md
+ 1579  sed -i '1s/# <your-github-username>/# ElodieFl/' contributors/ElodieFl.md
+ 1580  head -n 1 contributors/ElodieFl.md
+ 1581  git status
+ 1582  git diff --cached
+ 1583  cat contributors/Elodie_Flo.md
+ 1584  rm contributors/Elodie_Flo.md
+ 1585  git add contributors/ElodieFl.md
+ 1586  git status
+ 1587  git diff --cached
+ 1588  git commit -m "docs: add ElodieFl to contributors"
+ 1589  git push origin docs/add-Elodie_Flo
+ 1590  git fetch origin
+ 1591  git log --oneline --graph --decorate --all -10
+ 1592  git diff origin/docs/add-Elodie_Flo..HEAD -- contributors/
+ 1593  git diff HEAD..origin/docs/add-Elodie_Flo -- contributors/
+ 1594  git rebase origin/docs/add-Elodie_Flo
+ 1595  git status
+ 1596  cat contributors/ElodieFl.md
+ 1597  git add contributors/ElodieFl.md
+ 1598  git rm contributors/Elodie_Fl.md
+ 1599  git status
+ 1600  git rm contributors/Elodie_Flo.md
+ 1601  git status
+ 1602  git rebase --continue
+ 1603  git status
+ 1604  git push origin docs/add-Elodie_Flo
+ 1605  ls
+ 1606  cd ..
+ 1607  ls
+ 1608  cd host
+ 1609  cd ..
+ 1610  ls
+ 1611  cd etc
+ 1612  cd host
+ 1613  ls
+ 1614  cd ..
+ 1615  ssh felodie@10.201.27.2
+ 1616  ssh ma27-felodie@10.201.27.2
+ 1617  scp ~/Downloads/shotgun-assembly.yml ma27-felodie@10.201.27.2:~/
+ 1618  ls ~
+ 1619  ls
+ 1620  scp ~/shotgun-assembly.yml ma27-felodie@10.201.27.2:~/
+ 1621  ssh ma27-felodie@10.201.27.2
+ 1622  conda activate rachis-qiime2-2026.10
+ 1623  top
+ 1624  ls
+ 1625  cd gut-to-soil/
+ 1626  ls
+ 1627  qiime tools view demux.qzv
+ 1628  cd ..
+ 1629  conda activate rachis-qiime2-2026.10
+ 1630  cd ~/gut-to-soil
+ 1631  find . -type f \( -name "*.qza" -o -name "*.qzv" \) | sort
+ 1632  pwd
+ 1633  qiime info
+ 1634  find . -type f \( -name "*.qza" -o -name "*.qzv" -o -name "*.tsv" \) | sort
+ 1635  qiime tools view demux.qzv
+ 1636  qiime dada2 denoise-paired   --i-demultiplexed-seqs demux.qza   --p-trim-left-f 0   --p-trunc-len-f 250   --p-trim-left-r 0   --p-trunc-len-r 250   --o-representative-sequences asv-seqs.qza   --o-table asv-table.qza   --o-denoising-stats denoising-stats.qza   --o-base-transition-stats base-transition-stats.qza
+ 1637  ls -lh *.qza
+ 1638  qiime metadata tabulate   --m-input-file denoising-stats.qza   --o-visualization denoising-stats.qzv
+ 1639  qiime tools view denoising-stats.qzv
+ 1640  qiime tools export   --input-path denoising-stats.qzv   --output-path denoising-stats-export
+ 1641  ls denoising-stats-export
+ 1642  find denoising-stats-export -type f
+ 1643  column -t -s $'\t' denoising-stats-export/metadata.tsv | less -S
+ 1644  cat denoising-stats-export/metadata.tsv
+ 1645  python - <<'PY'
+ 1646  import csv
+ 1647  from statistics import median
+ 1648  fichier = "denoising-stats-export/metadata.tsv"
+ 1649  with open(fichier, newline="") as f:
+ 1650      lignes = list(csv.DictReader(
+ 1651          line for i, line in enumerate(f) if i != 1
+ 1652      , delimiter="\t"))
+ 1653  colonnes = [
+ 1654      "input", "filtered", "denoised", "merged", "non-chimeric"
+ 1655  ]
+ 1656  for colonne in colonnes:
+ 1657      valeurs = [int(l[colonne]) for l in lignes]
+ 1658      print(f"{colonne:15} médiane = {median(valeurs):.1f} | total = {sum(valeurs)}")
+ 1659  faibles = [l for l in lignes if int(l["non-chimeric"]) < 100]
+ 1660  print("\nÉchantillons avec moins de 100 lectures non chimériques :")
+ 1661  for l in faibles:
+ 1662      print(l["sample-id"], ":", l["non-chimeric"], "lectures")
+ 1663  print("\nNombre total d'échantillons :", len(lignes))
+ 1664  print("Nombre d'échantillons avec moins de 100 lectures :", len(faibles))
+ 1665  PY
+ 1666  qiime feature-table summarize   --i-table asv-table.qza   --m-metadata-file sample-metadata.tsv   --o-summary asv-table.qzv   --o-sample-frequencies sample-frequencies.qza   --o-feature-frequencies asv-frequencies.qza
+ 1667  qiime tools export   --input-path asv-table.qzv   --output-path asv-table-export
+ 1668  ls asv-table-export
+ 1669  explorer.exe asv-table-export/sample-frequencies.png
+ 1670  explorer.exe asv-table-export/feature-frequencies.png
+ 1671  ls -lh asv-table-export/*.png
+ 1672  explorer.exe "$(wslpath -w ~/gut-to-soil/asv-table-export)"
+ 1673  qiime feature-table tabulate-seqs   --i-data asv-seqs.qza   --o-visualization asv-seqs.qzv
+ 1674  qiime feature-table tabulate-seqs   --i-data asv-seqs.qza   --m-metadata-file asv-frequencies.qza   --o-visualization asv-seqs.qzv
+ 1675  qiime feature-table filter-features   --i-table asv-table.qza   --p-min-samples 2   --o-filtered-table asv-table-filtered.qza
+ 1676  qiime feature-table summarize   --i-table asv-table-filtered.qza   --m-metadata-file sample-metadata.tsv   --o-summary asv-table-filtered.qzv
+ 1677  qiime feature-table summarize   --i-table asv-table-filtered.qza   --m-metadata-file sample-metadata.tsv   --o-feature-frequencies asv-filtered-frequencies.qza   --o-sample-frequencies sample-filtered-frequencies.qza   --o-summary asv-table-filtered.qzv
+ 1678  qiime feature-table filter-seqs   --i-data asv-seqs.qza   --i-table asv-table-filtered.qza   --o-filtered-data asv-seqs-filtered.qza
+ 1679  qiime rescript get-gtdb-data   --p-version 202.0   --p-db-type SpeciesReps   --p-db-url australia   --o-gtdb-taxonomy reference-taxonomy.qza   --o-gtdb-sequences reference-sequences.qza
+ 1680  qiime feature-classifier fit-classifier-naive-bayes   --i-reference-reads reference-sequences.qza   --i-reference-taxonomy reference-taxonomy.qza   --p-feat-ext--n-features 2048   --p-classify--chunk-size 2000   --o-classifier suboptimal-16S-rRNA-classifier.qza
+ 1681  qiime feature-classifier fit-classifier-naive-bayes   --i-reference-reads reference-sequences.qza   --i-reference-taxonomy reference-taxonomy.qza   --p-feat-ext--n-features 2048   --p-classify--chunk-size 2000   --o-classifier suboptimal-16S-rRNA-classifier.qza
+ 1682  qiime feature-classifier classify-sklearn   --i-classifier suboptimal-16S-rRNA-classifier.qza   --i-reads asv-seqs-filtered.qza   --p-n-jobs 2   --o-classification taxonomy.qza
+ 1683  qiime metadata tabulate   --m-input-file taxonomy.qza   --o-visualization taxonomy.qzv
+ 1684  qiime taxa barplot   --i-table asv-table-filtered.qza   --i-taxonomy taxonomy.qza   --m-metadata-file sample-metadata.tsv   --o-visualization taxa-bar-plots.qzv
+ 1685  qiime diversity alpha-rarefaction   --i-table asv-table-filtered.qza   --p-max-depth 260   --m-metadata-file sample-metadata.tsv   --o-visualization alpha-rarefaction.qzv
+ 1686  qiime boots kmer-diversity   --i-table asv-table-filtered.qza   --i-sequences asv-seqs-filtered.qza   --m-metadata-file sample-metadata.tsv   --p-sampling-depth 96   --p-n 10   --p-no-replacement   --output-dir boots-kmer-diversity
+ 1687  qiime feature-table filter-samples   --i-table asv-table-filtered.qza   --m-metadata-file sample-metadata.tsv   --p-where '[SampleType] IN ("Human Excrement Compost", "Human Excrement", "Food Compost")'   --o-filtered-table asv-table-dominant-sample-types.qza
+ 1688  qiime taxa collapse   --i-table asv-table-dominant-sample-types.qza   --i-taxonomy taxonomy.qza   --p-level 6   --o-collapsed-table genus-table-dominant-sample-types.qza
+ 1689  qiime composition ancombc2   --i-table genus-table-dominant-sample-types.qza   --m-metadata-file sample-metadata.tsv   --p-fixed-effects-formula SampleType   --p-reference-levels 'SampleType::Human Excrement Compost'   --o-ancombc2-output genus-ancombc2-results.qza
+ 1690  qiime composition da-barplot   --i-data genus-ancombc2-results.qza   --o-visualization genus-ancombc2-barplot.qzv
+ 1691  qiime feature-table summarize   --i-table asv-table-dominant-sample-types.qza   --m-metadata-file sample-metadata.tsv   --o-visualization dominant-sample-types-summary.qzv   --o-sample-frequencies dominant-sample-frequencies.qza   --o-feature-frequencies dominant-feature-frequencies.qza
+ 1692  qiime feature-table summarize   --i-table asv-table-dominant-sample-types.qza   --m-metadata-file sample-metadata.tsv   --o-summary dominant-sample-types-summary.qzv   --o-sample-frequencies dominant-sample-frequencies.qza   --o-feature-frequencies dominant-feature-frequencies.qza
+ 1693  qiime tools export   --input-path dominant-sample-frequencies.qza   --output-dir dominant-sample-frequencies-export
+ 1694  qiime tools export   --input-path dominant-sample-frequencies.qza   --output-path dominant-sample-frequencies-export
+ 1695  ls dominant-sample-frequencies-export
+ 1696  cat dominant-sample-frequencies-export/metadata.tsv
+ 1697  qiime diversity core-metrics   --i-table asv-table-dominant-sample-types.qza   --p-sampling-depth 96   --m-metadata-file sample-metadata.tsv   --output-dir core-metrics-results
+ 1698  qiime diversity alpha-group-significance   --i-alpha-diversity core-metrics-results/observed_features_vector.qza   --m-metadata-file sample-metadata.tsv   --o-visualization core-metrics-results/observed-features-group-significance.qzv
+ 1699  qiime diversity alpha-group-significance   --i-alpha-diversity core-metrics-results/shannon_vector.qza   --m-metadata-file sample-metadata.tsv   --o-visualization core-metrics-results/shannon-group-significance.qzv
+ 1700  qiime diversity alpha-group-significance   --i-alpha-diversity core-metrics-results/evenness_vector.qza   --m-metadata-file sample-metadata.tsv   --o-visualization core-metrics-results/evenness-group-significance.qzv
+ 1701  qiime diversity beta-group-significance   --i-distance-matrix core-metrics-results/bray_curtis_distance_matrix.qza   --m-metadata-file sample-metadata.tsv   --m-metadata-column SampleType   --p-method permanova   --p-pairwise   --o-visualization core-metrics-results/bray-curtis-sampletype-significance.qzv
+ 1702  head -n 10 sample-metadata.tsv
+ 1703  python - <<'PY'
+ 1704  import pandas as pd
+ 1705  metadata = pd.read_csv("sample-metadata.tsv", sep="\t", dtype=str)
+ 1706  for column in ["SampleType", "Composting Time Point", "Date", "Season", "Compost pH", "Compost Moisture Percent", "Compost Temp C"]:
+ 1707      if column in metadata.columns:
+ 1708          print(f"\n{column}")
+ 1709          print(metadata[column].dropna().unique()[:20])
+ 1710      else:
+ 1711          print(f"\nColonne introuvable : {column}")
+ 1712  PY
+ 1713  python - <<'PY'
+ 1714  import pandas as pd
+ 1715  metadata = pd.read_csv("sample-metadata.tsv", sep="\t", comment="#", dtype=str)
+ 1716  columns = [
+ 1717      "SampleType",
+ 1718      "Composting Time Point",
+ 1719      "Compost pH",
+ 1720      "Compost Moisture Percent",
+ 1721      "Compost Temp C",
+ 1722      "Season"
+ 1723  ]
+ 1724  for col in columns:
+ 1725      if col in metadata.columns:
+ 1726          values = metadata[col].dropna()
+ 1727          print(f"\n{col}")
+ 1728          print("Nombre de valeurs :", len(values))
+ 1729          print("Valeurs distinctes :", values.nunique())
+ 1730          print("Valeurs manquantes :", metadata[col].isna().sum())
+ 1731          print("Exemples :", values.unique()[:15])
+ 1732  PY
+ 1733  qiime diversity adonis --help
+ 1734  qiime tools export   --input-path core-metrics-results/rarefied_table.qza   --output-path rarefied-table-export
+ 1735  ls rarefied-table-export
+ 1736  python - <<'PY'
+ 1737  import pandas as pd
+ 1738  from biom import load_table
+ 1739  # Charger les échantillons conservés après raréfaction
+ 1740  table = load_table("rarefied-table-export/feature-table.biom")
+ 1741  sample_ids = table.ids(axis="sample")
+ 1742  # Charger les métadonnées
+ 1743  metadata = pd.read_csv("sample-metadata.tsv", sep="\t", comment="#", dtype=str)
+ 1744  metadata = metadata.set_index("sample-id")
+ 1745  # Ne garder que les échantillons présents dans la table raréfiée
+ 1746  selected = metadata.loc[metadata.index.intersection(sample_ids)]
+ 1747  print("Nombre d'échantillons dans la table :", len(sample_ids))
+ 1748  print("Nombre d'échantillons avec métadonnées :", len(selected))
+ 1749  # Vérifier les variables intéressantes
+ 1750  columns = [
+ 1751      "SampleType",
+ 1752      "Composting Time Point",
+ 1753      "Compost pH",
+ 1754      "Compost Moisture Percent",
+ 1755      "Compost Temp C",
+ 1756      "Season"
+ 1757  ]
+ 1758  for col in columns:
+ 1759      if col in selected.columns:
+ 1760          values = selected[col].replace("", pd.NA).dropna()
+ 1761          print(f"\n--- {col} ---")
+ 1762          print("Valeurs renseignées :", len(values), "/", len(selected))
+ 1763          print("Nombre de valeurs distinctes :", values.nunique())
+ 1764          print(values.value_counts().head(15))
+ 1765      else:
+ 1766          print(f"\nColonne absente : {col}")
+ 1767  PY
+ 1768  python - <<'PY'
+ 1769  import pandas as pd
+ 1770  metadata = pd.read_csv("sample-metadata.tsv", sep="\t", comment="#", dtype=str)
+ 1771  metadata = metadata.set_index("sample-id")
+ 1772  from biom import load_table
+ 1773  table = load_table("rarefied-table-export/feature-table.biom")
+ 1774  ids = table.ids(axis="sample")
+ 1775  selected = metadata.loc[metadata.index.intersection(ids)].copy()
+ 1776  variables = [
+ 1777      "Composting Time Point",
+ 1778      "Compost Temp C",
+ 1779      "Compost pH",
+ 1780      "Compost Moisture Percent"
+ 1781  ]
+ 1782  for col in variables:
+ 1783      subset = selected[selected[col].notna() & (selected[col] != "")]
+ 1784      print(f"\n===== {col} =====")
+ 1785      print("Nombre d'échantillons :", len(subset))
+ 1786      print("\nRépartition par type d'échantillon :")
+ 1787      print(subset["SampleType"].value_counts())
+ 1788      print("\nValeurs observées :")
+ 1789      print(subset[col].value_counts().sort_index().to_string())
+ 1790  PY
+ 1791  qiime feature-table filter-samples   --i-table core-metrics-results/rarefied_table.qza   --m-metadata-file sample-metadata.tsv   --p-where '[Composting Time Point] > 0'   --o-filtered-table timepoint-table.qza
+ 1792  qiime diversity beta   --i-table timepoint-table.qza   --p-metric braycurtis   --o-distance-matrix timepoint-bray-curtis.qza
+ 1793  qiime diversity adonis   --i-distance-matrix timepoint-bray-curtis.qza   --m-metadata-file sample-metadata.tsv   --p-formula "Q('Composting Time Point')"   --p-permutations 999   --o-visualization timepoint-adonis.qzv
+ 1794  qiime diversity adonis   --i-distance-matrix timepoint-bray-curtis.qza   --m-metadata-file sample-metadata.tsv   --p-formula '`Composting Time Point`'   --p-permutations 999   --o-visualization timepoint-adonis.qzv
+ 1795  python - <<'PY'
+ 1796  from pathlib import Path
+ 1797  source = Path("sample-metadata.tsv")
+ 1798  destination = Path("sample-metadata-adonis.tsv")
+ 1799  lines = source.read_text().splitlines()
+ 1800  # Modifier uniquement la ligne d'en-tête
+ 1801  lines[0] = lines[0].replace(
+ 1802      "Composting Time Point",
+ 1803      "Composting_Time_Point"
+ 1804  )
+ 1805  destination.write_text("\n".join(lines) + "\n")
+ 1806  print("Fichier créé :", destination)
+ 1807  print("Nouvel en-tête :", lines[0])
+ 1808  PY
+ 1809  qiime diversity adonis   --i-distance-matrix timepoint-bray-curtis.qza   --m-metadata-file sample-metadata-adonis.tsv   --p-formula Composting_Time_Point   --p-permutations 999   --o-visualization timepoint-adonis.qzv
+ 1810  qiime tools export   --input-path timepoint-adonis.qzv   --output-path timepoint-adonis-export
+ 1811  ls timepoint-adonis-export
+ 1812  cat timepoint-adonis-export/adonis.tsv
+ 1813  python - <<'PY'
+ 1814  from pathlib import Path
+ 1815  lines = Path("sample-metadata.tsv").read_text().splitlines()
+ 1816  replacements = {
+ 1817      "Composting Time Point": "Composting_Time_Point",
+ 1818      "Compost Temp C": "Compost_Temp_C",
+ 1819      "Compost pH": "Compost_pH",
+ 1820      "Compost Moisture Percent": "Compost_Moisture_Percent"
+ 1821  }
+ 1822  headers = lines[0].split("\t")
+ 1823  headers = [replacements.get(h, h) for h in headers]
+ 1824  lines[0] = "\t".join(headers)
+ 1825  Path("sample-metadata-adonis.tsv").write_text("\n".join(lines) + "\n")
+ 1826  print("Métadonnées préparées.")
+ 1827  PY
+ 1828  qiime diversity adonis   --i-distance-matrix timepoint-bray-curtis.qza   --m-metadata-file sample-metadata-adonis.tsv   --p-formula Compost_Temp_C   --p-permutations 999   --o-visualization temperature-adonis.qzv
+ 1829  qiime tools export   --input-path temperature-adonis.qzv   --output-path temperature-adonis-export
+ 1830  cat temperature-adonis-export/adonis.tsv
+ 1831  cd ~/gut-to-soil
+ 1832  echo "===== FICHIERS QIIME 2 (.qza) ====="
+ 1833  find . -maxdepth 2 -type f -name "*.qza" | sort
+ 1834  echo "===== VISUALISATIONS QIIME 2 (.qzv) ====="
+ 1835  find . -maxdepth 2 -type f -name "*.qzv" | sort
+ 1836  qiime tools export   --input-path core-metrics-results/bray-curtis-sampletype-significance.qzv   --output-path permanova-sampletype-export
+ 1837  ls permanova-sampletype-export
+ 1838  echo "===== PERMANOVA GLOBALE ====="
+ 1839  cat permanova-sampletype-export/raw_data.tsv
+ 1840  echo "===== COMPARAISONS PAIRWISE ====="
+ 1841  cat permanova-sampletype-export/permanova-pairwise.csv
+ 1842  qiime tools export   --input-path genus-ancombc2-results.qza   --output-path genus-ancombc2-export
+ 1843  ls genus-ancombc2-export
+ 1844  qiime diversity pcoa   --i-distance-matrix timepoint-bray-curtis.qza   --o-pcoa timepoint-pcoa.qza
+ 1845  qiime emperor plot   --i-pcoa timepoint-pcoa.qza   --m-metadata-file sample-metadata-adonis.tsv   --o-visualization timepoint-emperor.qzv
+ 1846  mkdir -p rapport-results/visualisations rapport-results/donnees
+ 1847  cp demux.qzv denoising-stats.qzv    asv-table-filtered.qzv taxonomy.qzv taxa-bar-plots.qzv    alpha-rarefaction.qzv    rapport-results/visualisations/
+ 1848  cp core-metrics-results/*group-significance.qzv    core-metrics-results/*emperor.qzv    core-metrics-results/bray-curtis-sampletype-significance.qzv    timepoint-emperor.qzv timepoint-adonis.qzv temperature-adonis.qzv    genus-ancombc2-barplot.qzv    rapport-results/visualisations/
+ 1849  cp genus-ancombc2-export/*    rapport-results/donnees/
+ 1850  ls rapport-results/visualisations
+ 1851  echo "===== TABLE ASV ====="
+ 1852  ls -lh asv-table.qza asv-table-filtered.qza asv-table-dominant-sample-types.qza
+ 1853  echo "===== SÉQUENCES ====="
+ 1854  ls -lh asv-seqs.qza asv-seqs-filtered.qza
+ 1855  echo "===== TAXONOMIE ====="
+ 1856  ls -lh taxonomy.qza reference-taxonomy.qza
+ 1857  echo "===== DIVERSITÉ ====="
+ 1858  ls -lh core-metrics-results/*.qza
+ 1859  echo "===== ANALYSES TEMPORELLES ====="
+ 1860  ls -lh timepoint-table.qza timepoint-bray-curtis.qza timepoint-pcoa.qza
+ 1861  echo "===== ANCOM-BC2 ====="
+ 1862  ls -lh genus-ancombc2-results.qza
+ 1863  qiime tools export   --input-path taxa-bar-plots.qzv   --output-path taxa-bar-plots-export
+ 1864  ls taxa-bar-plots-export
+ 1865  cp taxa-bar-plots-export/level-1.csv rapport-results/donnees/domain.csv
+ 1866  cp taxa-bar-plots-export/level-2.csv rapport-results/donnees/phylum.csv
+ 1867  cp taxa-bar-plots-export/level-6.csv rapport-results/donnees/genus.csv
+ 1868  ls -lh rapport-results/donnees
+ 1869  cd ~/gut-to-soil
+ 1870  find . -maxdepth 2 -type f | sort
+ 1871  cd ~/gut-to-soil
+ 1872  mkdir -p rapport-results/artefacts
+ 1873  mkdir -p rapport-results/metadata
+ 1874  mkdir -p rapport-results/exports
+ 1875  mkdir -p rapport-results/visualisations
+ 1876  mkdir -p rapport-results/donnees
+ 1877  cp -n ./*.qza rapport-results/artefacts/
+ 1878  cp -n core-metrics-results/*.qza rapport-results/artefacts/
+ 1879  cp -n ./*.qzv rapport-results/visualisations/
+ 1880  cp -n core-metrics-results/*.qzv rapport-results/visualisations/
+ 1881  cp -n boots-kmer-diversity/*.qzv rapport-results/visualisations/
+ 1882  cp -n sample-metadata.tsv sample-metadata-adonis.tsv   rapport-results/metadata/
+ 1883  cp -r asv-table-export rapport-results/exports/
+ 1884  cp -r denoising-stats-export rapport-results/exports/
+ 1885  cp -r dominant-sample-frequencies-export rapport-results/exports/
+ 1886  cp -r genus-ancombc2-export rapport-results/exports/
+ 1887  cp -r permanova-sampletype-export rapport-results/exports/
+ 1888  cp -r rarefied-table-export rapport-results/exports/
+ 1889  cp -r taxa-bar-plots-export rapport-results/exports/
+ 1890  cp -r temperature-adonis-export rapport-results/exports/
+ 1891  cp -r timepoint-adonis-export rapport-results/exports/
+ 1892  du -sh rapport-results/*
+ 1893  cd ~
+ 1894  tar -czf gut-to-soil-backup.tar.gz gut-to-soil
+ 1895  ls -lh ~/gut-to-soil-backup.tar.gz
+ 1896  ls
+ 1897  cd ..
+ 1898  ls
+ 1899  cd ..
+ 1900  ls
+ 1901  cd home/elodie/Git-Course/
+ 1902  ls
+ 1903  cd protocol-library/
+ 1904  cd ~/Git-Course/protocol-library
+ 1905  git switch main
+ 1906  git fetch upstream
+ 1907  git merge upstream/main
+ 1908  git switch -c feat/qpcr-protocol
+ 1909  git branch
+ 1910  git remote -v
+ 1911  ls protocols/
+ 1912  cat protocols/PCR.md
+ 1913  ls protocols/
+ 1914  cat protocols/pcr.md
+ 1915  cat protocols/western-blot.md
+ 1916  cat protocols/pcr.md
+ 1917  cat > protocols/qpcr.md <<'EOF'
+# Quantitative PCR (qPCR)
+
+Quantify a target DNA sequence in real time using SYBR Green fluorescence during amplification.
+
+## Reagents (20 µL reaction)
+- 2x SYBR Green qPCR master mix: 10 µL
+- Forward primer (10 µM): 0.4 µL
+- Reverse primer (10 µM): 0.4 µL
+- Template DNA or cDNA: 2 µL
+- Nuclease-free water: 7.2 µL
+- Positive control and no-template control (NTC)
+
+## Steps
+1. Thaw all reagents on ice and mix gently.
+2. Prepare the reaction mix according to the volumes above, adjusting for the number of samples and controls.
+3. Dispense 18 µL of reaction mix into each qPCR well.
+4. Add 2 µL of template to each sample well.
+5. Add 2 µL of positive control to the positive control well.
+6. Add 2 µL of nuclease-free water to the NTC well instead of template.
+7. Seal the plate, briefly centrifuge it, and place it in the real-time PCR instrument.
+8. Run the cycling program recommended by the master mix manufacturer: initial denaturation, followed by 40 cycles of denaturation and annealing/extension with fluorescence acquisition.
+9. Perform a melting curve analysis to check the specificity of the amplification.
+10. Analyze the amplification curves and Ct values, checking that the positive control amplifies and the NTC shows no amplification.
+EOF
+
+ 1918  cat protocols/qpcr.md
+ 1919  git status
+ 1920  cat README.md
+ 1921  sed -i '/Western blot/a\- [Quantitative PCR (qPCR)](protocols/qpcr.md)' README.md
+ 1922  cat README.md
+ 1923  git diff
+ 1924  cat protocols/qpcr.md
+ 1925  git status
+ 1926  git diff
+ 1927  cat protocols/qpcr.md
+ 1928  git add README.md protocols/qpcr.md
+ 1929  git diff --staged
+ 1930  git commit -m "feat: add qPCR protocol"
+ 1931  git log -1 --oneline
+ 1932  git push -u origin feat/qpcr-protocol
+ 1933  cd ..
+ 1934  ls
+ 1935  cd ~/Git-Course/protocol-library
+ 1936  git status -sb
+ 1937  git branch
+ 1938  git status 2>&1 | tee -a ../worklog-Elodie_Flo-s2.txt
+ 1939  git log --oneline --graph --all 2>&1 | tee -a ../worklog-Elodie_Flo-s2.txt
+ 1940  ~/Git-Course/Ben_Marzouk-Abdoul_Sattar-Floret
+ 1941  git status
+ 1942  git remote -v
+ 1943  cat README.md
+ 1944  cd ~/Git-Course/Ben_Marzouk-Abdoul_Sattar-Floret
+ 1945  pwd
+ 1946  git status
+ 1947  git remote -v
+ 1948  cat README.md
+ 1949  cat << 'EOF' >> README.md
+
+## Branching strategy
+
+We choose a trunk-based development workflow. Each contributor works on short-lived branches and merges changes into the main branch frequently. This approach reduces merge conflicts and keeps the main branch up to date.
+EOF
+
+ 1950  tail -n 8 README.md
+ 1951  cp ../worklog-Elodie_Flo-s2.txt .
+ 1952  ls -l worklog-Elodie_Flo-s2.txt
+ 1953  git status
+ 1954  git diff README.md
+ 1955  git diff --no-index /dev/null worklog-Elodie_Flo-s2.txt | head -n 30
+ 1956  git status
+ 1957  git diff README.md
+ 1958  git add README.md worklog-Elodie_Flo-s2.txt
+ 1959  git status
+ 1960  git commit -m "chore: add session 2 work log"
+ 1961  git push origin main
+ 1962  git fetch origin
+ 1963  git status -sb
+ 1964  git log --oneline --graph --decorate --all -10
+ 1965  git merge origin/main
+ 1966  git status
+ 1967  git log --oneline --graph --decorate -8
+ 1968  git push origin main
+ 1969  git status
+ 1970  cd ~/Git-Course/protocol-library
+ 1971  history >> ../worklog-Elodie_Flo-s2.txt
