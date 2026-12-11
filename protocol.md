@@ -1,7 +1,4 @@
-hey it's hasmath
-hey c'est mon deuxieme commit
-hey it's elodi# CRISPR Knockout Screening Protocol
-
+# CRISPR Knockout Screening Protocol
 
 **Status:** Under review
 
@@ -15,6 +12,7 @@ screening.
 - Synthetic sgRNA (target-specific)
 - Electroporation buffer
 - HEK293 cells, passage < 20
+- Replicase G24
 
 ## Steps
 1. Design and order sgRNA targeting exon 2 of the gene of interest.
@@ -30,3 +28,4 @@ hey it's hasmath
 hey c'est mon deuxieme commit
 - Elodie: Include an additional quality control step before analyzing knockout efficiency.
 - Elodie: Document the expected validation criteria for the screening.
+step 7 modification from heddie
